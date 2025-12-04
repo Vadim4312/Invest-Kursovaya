@@ -4,20 +4,20 @@
 
   1. Запуск базы данных (PostgreSQL)
 
-  cd /Users/sasha/repositories/vadim
+  cd /Invest Kursovaya (корень проекта)
   docker-compose up -d
 
   Это запустит PostgreSQL на порту 5432 с базой данных investtracker.
 
   2. Запуск бэкенда (FastAPI)
 
-  cd /Users/sasha/repositories/vadim/backend
+  cd /backend
 
   # Создание виртуального окружения (если ещё не создано)
   python -m venv venv
 
   # Активация виртуального окружения
-  .\venv\Scripts\activate
+  .\venv\Scripts\activate (для Windows)
 
   # Установка зависимостей
   pip install -r requirements.txt
@@ -35,7 +35,7 @@
 
   3. Запуск фронтенда (React + Vite)
 
-  cd /Users/sasha/repositories/vadim/frontend
+  cd /frontend
 
   # Установка зависимостей
   npm install
@@ -57,7 +57,7 @@
   Остановка
 
   # Остановить PostgreSQL
-  cd /Users/sasha/repositories/vadim
+  cd /Invest Kursovaya (корень проекта)
   docker-compose down
 
   # Остановить бэкенд и фронтенд - просто нажми Ctrl+C в терминалах
